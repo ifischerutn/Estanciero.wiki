@@ -4,6 +4,7 @@ Todos los getter llamemoslos igual que a la variable, ej:
 object WIKI{
 
 var capacidad
+
 method capacidad(){
     return capacidad
   }

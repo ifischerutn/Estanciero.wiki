@@ -1,0 +1,20 @@
+
+Todos los getter llamemoslos igual que a la variable, ej:
+
+object WIKI{
+
+var capacidad
+method capacidad(){
+    return capacidad
+  }
+}
+
+
+
+
+
+
+
+
+
+(vayan agregando este tipo de datos para poder guiarnos y entender todo)
